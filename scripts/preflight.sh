@@ -12,4 +12,4 @@ if [[ "${1:-}" == --pull ]]; then
 elif [[ $# -ne 0 ]]; then
   echo 'Usage: bash scripts/preflight.sh [--pull]' >&2; exit 2
 fi
-printf '\nPreflight passed. Use your own disposable Linux VM for all labs.\n'
+printf '\nPreflight passed. Run the labs in your own isolated Docker environment with Linux containers.\n'
